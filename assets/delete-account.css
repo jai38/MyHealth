@@ -1,0 +1,24 @@
+/* Account deletion page. Uses the site's tokens from style.css. */
+.del { max-width: 640px; padding-bottom: 48px; }
+.del h1 { font-size: 36px; line-height: 42px; }
+.del .lead { max-width: none; }
+.del-card { margin-top: 20px; padding: 24px; }
+.del label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 8px; }
+.del input[type=text], .del input[type=tel] { width: 100%; min-height: 52px; padding: 0 14px; font: inherit; font-size: 18px; color: var(--t1); background: var(--scard); border: 2px solid var(--t3); border-radius: 14px; }
+.del input:focus-visible, .del button:focus-visible { outline: 3px solid var(--act); outline-offset: 2px; }
+.del-phone { display: flex; gap: 8px; align-items: stretch; }
+.del-cc { display: flex; align-items: center; padding: 0 14px; font-size: 18px; font-weight: 600; background: var(--btint); border-radius: 14px; }
+.del form .btn { margin-top: 16px; width: 100%; border: 0; color: #fff; cursor: pointer; font-family: inherit; }
+.del .btn.alt { color: var(--act); width: auto; margin-top: 0; border: 1px solid var(--bd); }
+.del .btn[disabled] { opacity: .55; cursor: not-allowed; }
+.del-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 16px; }
+.del-link { background: none; border: 0; color: var(--act); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; min-height: 44px; }
+.del-h { font-size: 16px; font-weight: 700; margin-top: 16px; }
+.del .cb { margin-top: 6px; }
+.del-check { display: flex !important; gap: 12px; align-items: flex-start; margin-top: 20px; font-weight: 600; }
+.del-check input { width: 24px; height: 24px; flex: none; margin-top: 2px; }
+.del-danger { background: #B3261E !important; box-shadow: none; }
+.del-error { margin-top: 16px; padding: 12px 16px; border-radius: 14px; background: var(--ncb); color: var(--nc); font-weight: 600; }
+.del-status { margin-top: 12px; min-height: 0; color: var(--t2); font-size: 14px; }
+.del [hidden] { display: none !important; }
+@media (max-width: 480px) { .wrap { padding: 0 16px; } .del h1 { font-size: 28px; line-height: 34px; } .del-card { padding: 18px; } }

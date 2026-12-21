@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your Ayoreni account</title>
+<meta name="description" content="Ask Ayoreni to delete your account and health data, without opening the app.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7FAFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07111F" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/delete-account.css">
+</head>
+<body>
+<!-- Web account deletion (Google Play requirement). No analytics, no third-party scripts, no secrets. -->
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="../" aria-label="Ayoreni, home"><img src="../assets/ayoreni-mark.svg" alt="" width="44" height="32">AYORENI</a>
+  </header>
+</div>
+
+<main id="main" class="wrap del">
+  <h1 id="del-title" tabindex="-1">Delete your Ayoreni account</h1>
+  <p class="lead">You can ask us to delete your account and your health information here, without the app. We will send a code to your phone number to check it is you.</p>
+
+  <div id="del-status" class="del-status" role="status" aria-live="polite"></div>
+  <div id="del-error" class="del-error" role="alert" hidden></div>
+
+  <section id="step-phone" class="card del-card" aria-labelledby="h-phone">
+    <h2 id="h-phone" class="ct">Step 1 of 3: your mobile number</h2>
+    <form id="form-phone" novalidate>
+      <label for="phone">Indian mobile number</label>
+      <div class="del-phone">
+        <span class="del-cc" aria-hidden="true">+91</span>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" aria-describedby="phone-hint" required>
+      </div>
+      <p id="phone-hint" class="fine">10 digits, starting with 6, 7, 8 or 9. We send a 6-digit code on WhatsApp.</p>
+      <button class="btn" type="submit" id="send">Send code</button>
+    </form>
+  </section>
+
+  <section id="step-code" class="card del-card" aria-labelledby="h-code" hidden>
+    <h2 id="h-code" class="ct">Step 2 of 3: enter the code</h2>
+    <p id="code-sent" class="cb"></p>
+    <form id="form-code" novalidate>
+      <label for="code">6-digit code</label>
+      <input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required>
+      <button class="btn" type="submit" id="verify">Check code</button>
+    </form>
+    <div class="del-row">
+      <button class="btn alt" type="button" id="resend">Send a new code</button>
+      <button class="btn alt" type="button" id="sms" hidden>Send by SMS instead</button>
+      <button class="del-link" type="button" id="change-number">Use a different number</button>
+    </div>
+  </section>
+
+  <section id="step-confirm" class="card del-card" aria-labelledby="h-confirm" hidden>
+    <h2 id="h-confirm" class="ct">Step 3 of 3: confirm</h2>
+    <h3 class="del-h">What will be deleted</h3>
+    <p class="cb">Your account, your profiles, medicines, reminders, health records and uploaded documents, and what Ayoreni read from them. You will be signed out on every phone.</p>
+    <h3 class="del-h">The 30-day wait</h3>
+    <p class="cb">Nothing is erased for 30 days. To cancel, sign in to the Ayoreni app with the same number during these 30 days. After that, the deletion cannot be undone.</p>
+    <h3 class="del-h">What is kept, and why</h3>
+    <p class="cb">Only what the law requires or what we need to keep the service safe: a short log of the request and of security events, which holds ids, action names and times, and no health information. Backups are kept for 7 days and then expire.</p>
+    <p class="cb">If you would like a copy of your data first, download it in the app before you confirm. See also the <a href="../#privacy">privacy section</a> of our site.</p>
+    <form id="form-confirm" novalidate>
+      <label class="del-check"><input type="checkbox" id="agree"> <span>I understand and I want to delete my account and data.</span></label>
+      <button class="btn del-danger" type="submit" id="confirm">Delete my account</button>
+    </form>
+  </section>
+
+  <section id="step-done" class="card del-card" aria-labelledby="h-done" hidden>
+    <h2 id="h-done" class="ct" tabindex="-1">Request received</h2>
+    <p class="cb">If this number has an Ayoreni account, it is now set to be deleted in 30 days. To cancel, sign in to the app with this number before then.</p>
+    <p class="cb">You can close this page.</p>
+  </section>
+
+  <p class="fine">Questions? Write to <a href="mailto:ayoreni.tech@gmail.com">ayoreni.tech@gmail.com</a>.</p>
+</main>
+
+<div class="wrap">
+  <footer class="foot">
+    <div class="brand"><img src="../assets/ayoreni-mark.svg" alt="" width="32" height="23">AYORENI</div>
+    <p><a href="../">Back to Ayoreni</a></p>
+    <p>© 2026 Ayoreni</p>
+  </footer>
+</div>
+<script src="../assets/delete-account.js"></script>
+</body>
+</html>
